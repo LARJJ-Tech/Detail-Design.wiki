@@ -1,5 +1,3 @@
-# Naming Conventions
-
 ## General Rules
 
 - Use **camelCase** within each section of a file name and for variable names.
