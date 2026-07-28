@@ -72,17 +72,17 @@ The `main` branch should always remain in a deployable, stable state. All develo
 - Use lowercase prefixes followed by a descriptive camelCase name.
 - You can name based on the task you are making or any other name you see fit. Potential examples below.
 
-| Type | Format | Example |
-|------|--------|---------|
-| New Feature | `feature_description` | `feature_addPerformanceCharts` |
-| Bug Fix | `fix_description` | `fix_pressureCalculation` |
-| Documentation | `docs_description` | `docs_updateNamingGuide` |
-| Refactor | `refactor_description` | `refactor_fileStructure` |
+```text
+dataStructure
+hpc_firstStageRevisions
+initialGasturbModel
+ansysAnalysisCfd
+```
 
 ## Commit Message Guidelines
 
 - Keep commit messages short and descriptive.
-- Break commits up; don't submit one megacommit. Check which files go together in a commit and describe the work you did.
+- Break commits up; don't submit one mega-commit. Check which files go together in a commit and describe the work you did.
 - Remember to include the tasks the commit closes with `Fixes #<Issue Number>` or `Closes #<Issue Number>`. Also include this on the PR in case you forget to include it in the commit messages.
 
 ### Good Examples
