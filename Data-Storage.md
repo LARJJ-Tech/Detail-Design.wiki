@@ -3,10 +3,10 @@
 | File or Data Type | Storage Location | Commit to GitHub |
 | --- | --- | --- |
 | Source code, scripts, models, configuration files, and project documentation | Appropriate project directory in this repository | Yes |
-| Microsoft Office files used for collaboration or project administration | Project Microsoft Teams SharePoint | Normally no |
+| Microsoft Office files used for collaboration or project administration | SharePoint Folder | Normally no |
 | Analysis datasets required to reproduce project results | `Data/GasTurb`, `Data/ReferenceData`, or another descriptive directory under `Data` | Yes, when reasonably sized |
 | Large data files used locally | `Data/LocalData` | No |
-| Large data files that must be shared with the team | Project Microsoft Teams SharePoint | No |
+| Large data files that must be shared with the team | SharePoint Folder | No |
 
 # GitHub Repository
 
