@@ -35,9 +35,9 @@ Do not commit:
 
 All files committed to the repository must follow the project naming conventions and Git workflow.
 
-# Microsoft Teams SharePoint
+# SharePoint Folder
 
-Microsoft Office Suite files used for team collaboration should be stored in the project Microsoft Teams SharePoint.
+Microsoft Office Suite files used for team collaboration should be stored in the project Project SharePoint Folder.
 
 This includes:
 
