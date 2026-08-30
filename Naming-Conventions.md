@@ -10,6 +10,11 @@
 - Use only letters, numbers, underscores (`_`), and periods (`.`) where appropriate.
 - Microsoft Suite Files will be kept on SharePoint.
 
+## Git Configuration Recognize Case Changes
+In the `Detail-Design` repository browse to `.git/` and open `config` with Notepad++ or equivalent program. 
+
+Line seven should read `ignorecase = true`. Change this to **`false`**
+
 ## Folder Naming Convention
 
 - Folder names should clearly describe their contents and follow a logical hierarchy.
