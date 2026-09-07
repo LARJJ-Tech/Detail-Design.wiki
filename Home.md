@@ -1,3 +1,4 @@
 Welcome to the Detail-Design wiki!
 
-<img width="476" height="625" alt="image-61b9b4e2-37d2-4a22-bdc5-e367653541a9" src="https://github.com/user-attachments/assets/63c03730-e273-4643-8e8b-43bec46ceda7" />
+<img width="490" height="623" alt="image" src="https://github.com/user-attachments/assets/2bc0dd53-f4cd-41a5-9df3-9b82a1413559" />
+
